@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hawaii Decision Map — Smiley Family Vacation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">&#127796; Smiley Family Hawaii</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#snapshot">Island Snapshot</a></li>
+      <li><a href="#decision-tree">Decision Tree</a></li>
+      <li><a href="#spectrum">Adventure Spectrum</a></li>
+      <li><a href="#clusters">Experiences</a></li>
+      <li><a href="#teen-wow">Teen Wow</a></li>
+      <li><a href="#verdict">Verdict</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Oahu vs Maui</h1>
+      <p class="hero-subtitle">The Smiley Family Decision Map</p>
+      <p class="hero-detail">6 people &middot; 6-7 days &middot; Summer 2026</p>
+      <a href="#snapshot" class="hero-cta">Start Exploring &#8595;</a>
+    </div>
+  </header>
+
+  <!-- SECTION 1: ISLAND PERSONALITY SNAPSHOT -->
+  <section id="snapshot" class="section section-snapshot">
+    <div class="container">
+      <h2 class="section-title">Island Personality Snapshot</h2>
+      <p class="section-subtitle">Two islands, two very different vibes. Here's how they compare at a glance.</p>
+
+      <div class="snapshot-grid">
+        <!-- OAHU CARD -->
+        <div class="snapshot-card oahu-card">
+          <div class="snapshot-card-header oahu-header">
+            <h3>&#127965; Oahu</h3>
+            <span class="island-nickname">"The Gathering Place"</span>
+          </div>
+          <div class="snapshot-card-body">
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127754;</span>
+              <div>
+                <strong>Overall Vibe</strong>
+                <p>Energetic mix of city, culture, and nature. Urban convenience meets tropical beauty. Waikiki buzz with North Shore chill just 45 minutes away.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#9968;</span>
+              <div>
+                <strong>Scenery</strong>
+                <p>Dramatic volcanic ridges, lush windward coast, iconic Diamond Head, turquoise bays, and legendary North Shore surf breaks.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127939;</span>
+              <div>
+                <strong>Activity Level</strong>
+                <p>High variety. Hiking, surfing, snorkeling, ATV tours, zip-lining, paddleboarding, and kayaking all easily accessible without long drives.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127979;</span>
+              <div>
+                <strong>Culture & History</strong>
+                <p>Pearl Harbor, Iolani Palace, Polynesian Cultural Center, historic Chinatown, and living Hawaiian culture everywhere. Strongest cultural offerings of any island.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#129406;</span>
+              <div>
+                <strong>Adventure</strong>
+                <p>Kualoa Ranch (Jurassic Park filming location), shark cage diving, North Shore surf lessons, Stairway to Heaven views, Hanauma Bay snorkeling.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAUI CARD -->
+        <div class="snapshot-card maui-card">
+          <div class="snapshot-card-header maui-header">
+            <h3>&#127755; Maui</h3>
+            <span class="island-nickname">"The Valley Isle"</span>
+          </div>
+          <div class="snapshot-card-body">
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127754;</span>
+              <div>
+                <strong>Overall Vibe</strong>
+                <p>Laid-back resort luxury meets raw natural beauty. More spread out, slower paced, and scenic at every turn. Feels more "remote paradise."</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#9968;</span>
+              <div>
+                <strong>Scenery</strong>
+                <p>Haleakala volcano towering at 10,000 feet, Road to Hana waterfalls, dramatic sea cliffs, golden and red sand beaches, Molokini crater.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127939;</span>
+              <div>
+                <strong>Activity Level</strong>
+                <p>Moderate. Amazing experiences but more spread out. Some top attractions (Road to Hana, Haleakala) require significant driving on winding roads.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#127979;</span>
+              <div>
+                <strong>Culture & History</strong>
+                <p>Historic Lahaina town (rebuilt after 2023 fire), Old Lahaina Luau, upcountry farms, smaller-scale but authentic cultural experiences.</p>
+              </div>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-icon">&#129406;</span>
+              <div>
+                <strong>Adventure</strong>
+                <p>Haleakala sunrise, Road to Hana waterfalls, Molokini snorkeling, zip-lining through eucalyptus forest, cliff jumping at natural pools.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE DECISION TREE -->
+  <section id="decision-tree" class="section section-decision">
+    <div class="container">
+      <h2 class="section-title">Interactive Decision Tree</h2>
+      <p class="section-subtitle">Answer a few questions and discover which island fits your family best.</p>
+
+      <div class="decision-container" id="decisionContainer">
+        <!-- Decision tree nodes are rendered by JavaScript -->
+      </div>
+
+      <div class="decision-progress" id="decisionProgress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <button class="restart-btn" id="restartBtn" style="display:none;">&#8634; Start Over</button>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ADVENTURE SPECTRUM -->
+  <section id="spectrum" class="section section-spectrum">
+    <div class="container">
+      <h2 class="section-title">Adventure Spectrum</h2>
+      <p class="section-subtitle">Where do Oahu and Maui fall on the adventure scale? And where does the Smiley family fit?</p>
+
+      <div class="spectrum-wrapper">
+        <div class="spectrum-labels">
+          <span class="spectrum-label-left">&#127961; City + Culture</span>
+          <span class="spectrum-label-right">&#127795; Wild Nature + Scenic</span>
+        </div>
+        <div class="spectrum-track">
+          <div class="spectrum-fill"></div>
+          <div class="spectrum-marker oahu-marker" style="left: 35%;">
+            <div class="marker-dot"></div>
+            <div class="marker-label">Oahu</div>
+          </div>
+          <div class="spectrum-marker maui-marker" style="left: 78%;">
+            <div class="marker-dot"></div>
+            <div class="marker-label">Maui</div>
+          </div>
+          <div class="spectrum-marker family-marker" style="left: 52%;">
+            <div class="marker-dot family-dot"></div>
+            <div class="marker-label family-label">Smiley Family</div>
+          </div>
+        </div>
+        <div class="spectrum-ticks">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="spectrum-analysis">
+        <div class="analysis-card">
+          <h4>&#128204; Where You Land</h4>
+          <p>Your family sits right in the middle of the spectrum. You want <strong>ocean activities and hiking</strong> (nature-leaning) but also value <strong>variety of things to do</strong> and <strong>cultural experiences</strong> (city-leaning). This actually puts you slightly closer to <strong>Oahu's sweet spot</strong>, where you get both worlds without needing to drive long winding roads to access them.</p>
+        </div>
+        <div class="analysis-card">
+          <h4>&#128663; The Car Sickness Factor</h4>
+          <p>This is the hidden variable that shifts the needle. Maui's most iconic experiences (Road to Hana, Haleakala switchbacks) require exactly the kind of winding mountain/cliff roads that trigger car sickness. On Oahu, top attractions are accessible via <strong>straightforward highways</strong> with significantly less winding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: EXPERIENCE CLUSTERS -->
+  <section id="clusters" class="section section-clusters">
+    <div class="container">
+      <h2 class="section-title">Experience Clusters</h2>
+      <p class="section-subtitle">The best of each island, organized by what matters to your family.</p>
+
+      <div class="cluster-tabs">
+        <button class="cluster-tab active" data-tab="adventure">&#129406; Adventure</button>
+        <button class="cluster-tab" data-tab="ocean">&#127754; Ocean</button>
+        <button class="cluster-tab" data-tab="culture">&#127979; Culture</button>
+        <button class="cluster-tab" data-tab="scenic">&#9968; Scenic</button>
+        <button class="cluster-tab" data-tab="beaches">&#127958; Beaches</button>
+      </div>
+
+      <!-- ADVENTURE -->
+      <div class="cluster-content active" id="tab-adventure">
+        <div class="cluster-grid">
+          <div class="cluster-column">
+            <h3 class="cluster-island-title oahu-text">&#127965; Oahu</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#128003;</span>
+              <h4>Kualoa Ranch ATV Tours</h4>
+              <p>Race ATVs through the Jurassic Park filming valley. Multiple tour options from 1-2 hours. Teens love this.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127940;</span>
+              <h4>North Shore Surf Lessons</h4>
+              <p>Learn to surf on the legendary North Shore. Summer swells are gentler, perfect for beginners. World-famous surf culture.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128526;</span>
+              <h4>Zip-lining at CLIMB Works</h4>
+              <p>8-line zip-line course with panoramic views of Kaneohe Bay. Side-by-side lines let family members race.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#129416;</span>
+              <h4>Shark Cage Diving</h4>
+              <p>Get face-to-face with Galapagos sharks from a cage off the North Shore. No experience needed. Ages 3+.</p>
+            </div>
+          </div>
+          <div class="cluster-column">
+            <h3 class="cluster-island-title maui-text">&#127755; Maui</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127800;</span>
+              <h4>Zip-line Through Eucalyptus</h4>
+              <p>Soar through lush canopy on Maui's north side. Several operators with courses from beginner to extreme.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127754;</span>
+              <h4>Waterfall Hikes</h4>
+              <p>Twin Falls and other accessible waterfalls. Some are easy walks, others more rugged scrambles. Best with dry conditions.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128692;</span>
+              <h4>Haleakala Bike Descent</h4>
+              <p>Coast 23 miles downhill from the volcano summit. Breathtaking views but involves winding switchback road.</p>
+              <span class="warning-badge">&#9888; Winding road</span>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127796;</span>
+              <h4>Road to Hana Adventure</h4>
+              <p>620 curves, 59 bridges, countless waterfalls. The most famous scenic drive in Hawaii.</p>
+              <span class="warning-badge">&#9888; Major car sickness risk</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OCEAN -->
+      <div class="cluster-content" id="tab-ocean">
+        <div class="cluster-grid">
+          <div class="cluster-column">
+            <h3 class="cluster-island-title oahu-text">&#127965; Oahu</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#128032;</span>
+              <h4>Hanauma Bay Snorkeling</h4>
+              <p>Protected marine sanctuary with crystal-clear water and hundreds of tropical fish. Beginner-friendly. Reservations required.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127940;</span>
+              <h4>Waikiki Surf & SUP</h4>
+              <p>Gentle waves perfect for first-time surfers and stand-up paddleboarding. Dozens of rental shops and instructors.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128034;</span>
+              <h4>North Shore Turtle Spotting</h4>
+              <p>Swim alongside Hawaiian green sea turtles at Laniakea Beach. They regularly come to shore to bask.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128741;</span>
+              <h4>Kaneohe Sandbar Kayaking</h4>
+              <p>Kayak to a stunning sandbar in Kaneohe Bay surrounded by the Ko'olau Mountains. Shallow, calm water.</p>
+            </div>
+          </div>
+          <div class="cluster-column">
+            <h3 class="cluster-island-title maui-text">&#127755; Maui</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#128032;</span>
+              <h4>Molokini Crater Snorkeling</h4>
+              <p>Boat trip to a submerged volcanic crater with 150+ foot visibility. World-class snorkeling destination.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#129433;</span>
+              <h4>Sea Turtle Encounters</h4>
+              <p>Maui has numerous beaches where turtles feed close to shore. Hookipa Beach is especially reliable.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127940;</span>
+              <h4>Surf Lessons in Lahaina</h4>
+              <p>Gentle breaks near Lahaina make for great beginner surfing. Smaller crowds than Waikiki.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128011;</span>
+              <h4>Whale Watching</h4>
+              <p>Maui is the whale-watching capital of Hawaii. Humpbacks arrive November-April.</p>
+              <span class="warning-badge">&#9888; Not available in summer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CULTURE -->
+      <div class="cluster-content" id="tab-culture">
+        <div class="cluster-grid">
+          <div class="cluster-column">
+            <h3 class="cluster-island-title oahu-text">&#127965; Oahu</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#9875;</span>
+              <h4>Pearl Harbor & USS Arizona</h4>
+              <p>Powerfully moving WWII memorial. Free tickets to the USS Arizona Memorial, plus optional museum tours. Allow half a day.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127917;</span>
+              <h4>Polynesian Cultural Center</h4>
+              <p>Six island villages showcasing Polynesian cultures. Evening luau and spectacular show. Best cultural experience in Hawaii.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127984;</span>
+              <h4>Iolani Palace</h4>
+              <p>The only royal palace on American soil. Tour the beautifully restored home of Hawaii's last monarchs.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127860;</span>
+              <h4>Historic Chinatown</h4>
+              <p>Bustling district with art galleries, lei stands, dim sum shops, and authentic local flavor. Walking distance from downtown.</p>
+            </div>
+          </div>
+          <div class="cluster-column">
+            <h3 class="cluster-island-title maui-text">&#127755; Maui</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127780;</span>
+              <h4>Lahaina Historic District</h4>
+              <p>Former whaling capital with banyan tree courtyard, art galleries, and waterfront history. Community is rebuilding after the 2023 fire.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128293;</span>
+              <h4>Old Lahaina Luau</h4>
+              <p>Considered the most authentic luau in Hawaii. Traditional feast, hula, and fire dancing on the oceanfront.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127806;</span>
+              <h4>Upcountry Farm Tours</h4>
+              <p>Visit lavender farms, goat dairies, and tropical gardens on the slopes of Haleakala. Peaceful and scenic.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128752;</span>
+              <h4>Hawaiian Outrigger Canoeing</h4>
+              <p>Paddle a traditional outrigger canoe along Maui's coast. A hands-on connection to Hawaiian seafaring heritage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCENIC -->
+      <div class="cluster-content" id="tab-scenic">
+        <div class="cluster-grid">
+          <div class="cluster-column">
+            <h3 class="cluster-island-title oahu-text">&#127965; Oahu</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127749;</span>
+              <h4>Diamond Head Hike</h4>
+              <p>Iconic 1.6-mile round trip volcanic crater hike. Panoramic views of Waikiki and the coastline. Best at sunrise.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127796;</span>
+              <h4>Windward Coast Drive</h4>
+              <p>Pali Highway lookout, Kualoa Beach views, and Chinaman's Hat island. Stunning scenery on mostly straight roads.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127774;</span>
+              <h4>Lanikai Pillbox Hike</h4>
+              <p>Short but rewarding hike to WWII bunkers with jaw-dropping views of the Mokulua Islands and turquoise water.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127758;</span>
+              <h4>Makapu'u Lighthouse Trail</h4>
+              <p>Paved 2-mile round trip with ocean views the entire way. Chance to spot whales in winter, sea turtles year-round.</p>
+            </div>
+          </div>
+          <div class="cluster-column">
+            <h3 class="cluster-island-title maui-text">&#127755; Maui</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127747;</span>
+              <h4>Haleakala Sunrise</h4>
+              <p>Watch the sun rise above the clouds at 10,023 feet. Otherworldly volcanic landscape. Reservations required.</p>
+              <span class="warning-badge">&#9888; Winding switchbacks to summit</span>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127752;</span>
+              <h4>Road to Hana Waterfalls</h4>
+              <p>Dozens of waterfalls along one of the world's most scenic drives. 52 miles of breathtaking coastal and jungle views.</p>
+              <span class="warning-badge">&#9888; 620 curves &mdash; car sickness risk</span>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127773;</span>
+              <h4>Iao Valley State Park</h4>
+              <p>Lush green valley with the iconic Iao Needle rock formation. Easy, paved walking paths. No winding roads needed.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127748;</span>
+              <h4>Nakalele Blowhole</h4>
+              <p>Natural ocean blowhole shooting water up to 100 feet. Heart-shaped rock nearby. Short hike from the road.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEACHES -->
+      <div class="cluster-content" id="tab-beaches">
+        <div class="cluster-grid">
+          <div class="cluster-column">
+            <h3 class="cluster-island-title oahu-text">&#127965; Oahu</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127958;</span>
+              <h4>Lanikai Beach</h4>
+              <p>Consistently rated one of the world's best beaches. Powder-soft sand, calm turquoise water, two offshore islands. Postcard-perfect.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127754;</span>
+              <h4>Waikiki Beach</h4>
+              <p>The iconic crescent of sand with Diamond Head views. Gentle waves for beginners, buzzing energy, and every service you could want nearby.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128034;</span>
+              <h4>North Shore Beaches</h4>
+              <p>Sunset Beach, Pipeline, Waimea Bay. Summer brings calm water perfect for swimming. World-famous stretches of golden sand.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127756;</span>
+              <h4>Kailua Beach Park</h4>
+              <p>Wide, windswept beach ideal for kayaking, boogie boarding, and long walks. Less crowded than Waikiki with ample parking.</p>
+            </div>
+          </div>
+          <div class="cluster-column">
+            <h3 class="cluster-island-title maui-text">&#127755; Maui</h3>
+            <div class="experience-card">
+              <span class="exp-icon">&#127958;</span>
+              <h4>Ka'anapali Beach</h4>
+              <p>Three miles of golden sand with cliff diving at Black Rock. Resort-lined but stunning. Great snorkeling right off the beach.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#127774;</span>
+              <h4>Wailea Beach</h4>
+              <p>Pristine crescent beach on the sunny south side. Calm water, soft sand, and a beautiful coastal walking path.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#10052;</span>
+              <h4>Big Beach (Makena)</h4>
+              <p>Massive stretch of undeveloped golden sand. Powerful shore break for boogie boarding. One of Maui's most beautiful.</p>
+            </div>
+            <div class="experience-card">
+              <span class="exp-icon">&#128308;</span>
+              <h4>Red Sand Beach</h4>
+              <p>Hidden cove with striking red volcanic sand. Requires a short, steep trail to access. Unique and dramatic.</p>
+              <span class="warning-badge">&#9888; Tricky trail access</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: TEEN WOW FACTOR -->
+  <section id="teen-wow" class="section section-teen">
+    <div class="container">
+      <h2 class="section-title">Teen Wow Factor</h2>
+      <p class="section-subtitle">What will get your 12, 14, 16, and 18-year-olds genuinely excited? These are the "this is so cool" moments.</p>
+
+      <div class="teen-grid">
+        <div class="teen-column">
+          <h3 class="teen-island-title oahu-text">&#127965; Oahu</h3>
+
+          <div class="teen-card">
+            <div class="teen-card-number">1</div>
+            <div class="teen-card-content">
+              <h4>&#128003; Kualoa Ranch ATV Tours</h4>
+              <p>Drive ATVs through the actual Jurassic Park valley. Mud, speed, movie-set locations, and jaw-dropping scenery. Ages 10+ can ride their own ATV (16+ to drive). This is the kind of thing they'll post about for weeks.</p>
+              <span class="age-tag">Ages 10+</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">2</div>
+            <div class="teen-card-content">
+              <h4>&#127940; North Shore Surf Culture</h4>
+              <p>Take a surf lesson at the most famous surfing coastline in the world. Summer waves are mellow enough for beginners. After, hit the food trucks at Haleiwa for acai bowls and garlic shrimp. The whole North Shore vibe is peak teen cool.</p>
+              <span class="age-tag">All ages</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">3</div>
+            <div class="teen-card-content">
+              <h4>&#9875; Pearl Harbor</h4>
+              <p>Standing above the sunken USS Arizona where you can still see oil rising from the ship. Walking through the USS Missouri where Japan surrendered to end WWII. It's one of those rare experiences that hits differently in person, even for teenagers.</p>
+              <span class="age-tag">All ages</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">4</div>
+            <div class="teen-card-content">
+              <h4>&#129416; Shark Cage Diving</h4>
+              <p>A boat takes you 3 miles offshore where you drop into a cage surrounded by Galapagos and sandbar sharks. No scuba certification needed. No minimum age (but most operators recommend 3+). Adrenaline rating: off the charts.</p>
+              <span class="age-tag">Ages 3+</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">5</div>
+            <div class="teen-card-content">
+              <h4>&#127774; Diamond Head Sunrise Hike</h4>
+              <p>Wake up early, hike inside a volcanic crater, and watch the sunrise from the top overlooking Waikiki and the Pacific. It's 1.6 miles round trip with stairs and a tunnel. Perfect for active teens. Reserve in advance.</p>
+              <span class="age-tag">All ages</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">6</div>
+            <div class="teen-card-content">
+              <h4>&#127754; Waikiki Beach Activities</h4>
+              <p>Surfing, stand-up paddleboarding, outrigger canoe rides, bodyboarding, and parasailing all from one stretch of beach. Teens can independently explore the shops and food scene along Kalakaua Avenue. Freedom + ocean = happy teens.</p>
+              <span class="age-tag">All ages</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="teen-column">
+          <h3 class="teen-island-title maui-text">&#127755; Maui</h3>
+
+          <div class="teen-card">
+            <div class="teen-card-number">1</div>
+            <div class="teen-card-content">
+              <h4>&#127747; Haleakala Sunrise</h4>
+              <p>Wake up at 2 AM, drive to 10,023 feet, and watch the sun rise above a sea of clouds on a volcanic moonscape. It looks like standing on Mars. Genuinely one of the most spectacular natural sights on Earth.</p>
+              <span class="age-tag">All ages</span>
+              <span class="warning-badge">&#9888; Winding switchback drive (car sickness risk)</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">2</div>
+            <div class="teen-card-content">
+              <h4>&#128032; Molokini Crater Snorkeling</h4>
+              <p>Take a boat to a half-submerged volcanic crater in the middle of the ocean. Crystal-clear water with 150+ foot visibility. Tropical fish, reef sharks, and sea turtles. It's like snorkeling inside a nature documentary.</p>
+              <span class="age-tag">All ages (must swim)</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">3</div>
+            <div class="teen-card-content">
+              <h4>&#127752; Waterfall Hikes</h4>
+              <p>Trek through bamboo forests to hidden waterfalls you can swim under. Twin Falls is the most accessible. The full Road to Hana has dozens more, but even just Twin Falls alone is magical.</p>
+              <span class="age-tag">All ages</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">4</div>
+            <div class="teen-card-content">
+              <h4>&#128526; Zip-lining</h4>
+              <p>Multiple zip-line courses ranging from beginner-friendly to extreme. Fly over gulches and through canopy on Maui's north shore. Some courses run side-by-side so you can race family members.</p>
+              <span class="age-tag">Ages 10+ (varies by operator)</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">5</div>
+            <div class="teen-card-content">
+              <h4>&#128011; Whale Watching</h4>
+              <p>Maui is the #1 whale-watching spot in the US. Humpback whales breach, spy-hop, and tail-slap just offshore. It's awe-inspiring when you're 50 feet from a 40-ton whale.</p>
+              <span class="warning-badge">&#9888; Season is November - April only. NOT available in summer.</span>
+            </div>
+          </div>
+
+          <div class="teen-card">
+            <div class="teen-card-number">6</div>
+            <div class="teen-card-content">
+              <h4>&#128167; Cliff Jumping</h4>
+              <p>Jump off rocks into natural ocean pools and freshwater pools. Black Rock at Ka'anapali is the most popular spot, with jumps from about 20 feet. Various natural pools along the Road to Hana offer more options.</p>
+              <span class="age-tag">Teens+ (at own risk)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-sickness-callout">
+        <div class="callout-icon">&#128663;</div>
+        <div class="callout-content">
+          <h4>Important: Car Sickness Factor</h4>
+          <p>With mom and the 16-year-old getting car sick, several of Maui's top experiences become challenging. The <strong>Road to Hana</strong> has 620 curves over 52 miles of narrow, winding cliff-side road. <strong>Haleakala</strong> involves switchback roads climbing 10,000 feet. These are Maui's #1 and #2 attractions, and both are tough for car-sickness-prone passengers.</p>
+          <p>On <strong>Oahu</strong>, most attractions are connected by wide, straight highways. The most "winding" drive is the Pali Highway, which is gentle by comparison. This means the whole family can enjoy everything together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: THE SMILEY FAMILY VERDICT -->
+  <section id="verdict" class="section section-verdict">
+    <div class="container">
+      <h2 class="section-title">The Smiley Family Verdict</h2>
+      <p class="section-subtitle">Based on everything we know about your family, here's the honest breakdown.</p>
+
+      <div class="verdict-paths">
+        <div class="verdict-path oahu-path">
+          <div class="verdict-path-header">
+            <h3>Choose Oahu if you prioritize...</h3>
+          </div>
+          <ul class="verdict-list">
+            <li><span class="verdict-check">&#10003;</span> Everyone being able to enjoy every activity together (no one left behind due to car sickness)</li>
+            <li><span class="verdict-check">&#10003;</span> Variety of activities within short, easy drives</li>
+            <li><span class="verdict-check">&#10003;</span> Strong cultural and historical experiences (Pearl Harbor, Polynesian Cultural Center)</li>
+            <li><span class="verdict-check">&#10003;</span> Teen-friendly independence (Waikiki walkability)</li>
+            <li><span class="verdict-check">&#10003;</span> Multiple excellent hiking options (Diamond Head, Lanikai Pillbox, Makapu'u, Koko Head)</li>
+            <li><span class="verdict-check">&#10003;</span> Excellent ocean activities (Hanauma Bay, North Shore, Waikiki)</li>
+            <li><span class="verdict-check">&#10003;</span> A mix of buzzy energy and quiet moments (North Shore vs. Waikiki)</li>
+            <li><span class="verdict-check">&#10003;</span> Mom can relax on world-class beaches while dad and kids do water sports nearby</li>
+          </ul>
+        </div>
+
+        <div class="verdict-path maui-path">
+          <div class="verdict-path-header">
+            <h3>Choose Maui if you prioritize...</h3>
+          </div>
+          <ul class="verdict-list">
+            <li><span class="verdict-check">&#10003;</span> A quieter, more resort-focused relaxation vibe</li>
+            <li><span class="verdict-check">&#10003;</span> "Once-in-a-lifetime" natural spectacles (Haleakala sunrise, Molokini)</li>
+            <li><span class="verdict-check">&#10003;</span> Feeling like you're on a remote tropical island</li>
+            <li><span class="verdict-check">&#10003;</span> Fewer crowds overall (especially away from Ka'anapali)</li>
+            <li><span class="verdict-check">&#10003;</span> Stunning resort beaches with calm water</li>
+            <li><span class="verdict-check">&#10003;</span> You're willing to work around the car sickness issue (Dramamine, strategic seating, skipping Road to Hana)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="final-verdict">
+        <div class="verdict-badge">&#127796; Our Recommendation</div>
+        <h3>For the Smiley Family: Oahu Gets the Edge</h3>
+        <div class="verdict-reasons">
+          <p>Both islands would give your family an incredible vacation. But when we stack up your specific priorities, Oahu has a meaningful advantage:</p>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#128663;</span>
+            <div>
+              <strong>Car Sickness is the Deciding Factor</strong>
+              <p>Maui's two biggest draws &mdash; Road to Hana and Haleakala &mdash; are exactly the kind of winding roads that make car sickness miserable. On Oahu, the whole family can do everything together without anyone suffering. That's huge for a family of six.</p>
+            </div>
+          </div>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#9968;</span>
+            <div>
+              <strong>Hiking is Excellent on Oahu</strong>
+              <p>Diamond Head, Lanikai Pillbox, Makapu'u Lighthouse, Koko Head, Manoa Falls, and Kualoa area trails. You won't run out of hikes, and they're all easily accessible.</p>
+            </div>
+          </div>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#127754;</span>
+            <div>
+              <strong>Ocean Activities are World-Class</strong>
+              <p>Hanauma Bay snorkeling, North Shore surf lessons, Waikiki paddleboarding, Kaneohe Bay kayaking, shark cage diving. Dad and the kids will be in heaven. Meanwhile, mom can relax on Lanikai or Kailua Beach &mdash; some of the most beautiful beaches in the world.</p>
+            </div>
+          </div>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#127917;</span>
+            <div>
+              <strong>Teens Will Love It</strong>
+              <p>Kualoa Ranch ATVs, shark cage diving, North Shore surf culture, Diamond Head sunrise, and Waikiki's energy give teens plenty to be excited about. Plus, older teens can explore Waikiki somewhat independently.</p>
+            </div>
+          </div>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#128203;</span>
+            <div>
+              <strong>Relaxed Pace is Achievable</strong>
+              <p>Despite Oahu's reputation as the "busy" island, you can absolutely have a relaxed trip. Stay in Kailua or Ko Olina instead of central Waikiki for a chill base, and plan one activity per day. The short drive times mean less time in the car and more time actually enjoying things.</p>
+            </div>
+          </div>
+
+          <div class="verdict-factor">
+            <span class="factor-icon">&#127979;</span>
+            <div>
+              <strong>Culture & History Without Detours</strong>
+              <p>Pearl Harbor and the Polynesian Cultural Center are both must-dos for a family with moderate interest in history and culture. Maui simply can't match these experiences.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="verdict-caveat">
+          <h4>&#128161; One More Thought</h4>
+          <p>If dad has already done Oahu extensively on his previous trip, Maui might feel more "fresh and new." In that case, you could still do Maui and simply skip the Road to Hana, take Dramamine for Haleakala, and focus on Ka'anapali/Wailea beaches, Molokini snorkeling, and the less-winding west side. But for a family where everyone can enjoy everything together? Oahu is the stronger pick.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Made with &#127796; for the Smiley Family &middot; Hawaii 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
